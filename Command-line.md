@@ -27,32 +27,31 @@ Welcome to the ModelTest wiki!
 
 | Short | Long        | Opt |    Description |
 | --- | ----------------------- | ---- | -------------------- |                                                      
-|  -a,| --asc-bias |_algorithm[:values]_ |    includes ascertainment bias correction|
-|     |            |                   |      check modeltest manual for more information|
+|  -a,| --asc-bias |_algorithm[:values]_ |    includes ascertainment bias correction (check modeltest manual for more information) |
 |     |            |lewis              |    Lewis (2001)|                        
 |     |            |felsenstein        |    Felsenstein (requires number of invariant sites)|
 |     |            |stamatakis         |    Leaché et al. (2015) (requires invariant sites composition)|
 |  -f,| --frequencies |[ef]            |    sets the candidate models frequencies|
-|     |               | e               |    estimated - maximum likelihood (DNA) / empirical (AA)|
-|     |               | f               |    fixed - equal (DNA) / model defined (AA)|
+|     |               | e              |    estimated - maximum likelihood (DNA) / empirical (AA)|
+|     |               | f              |    fixed - equal (DNA) / model defined (AA)|
 |  -h,| --model-het |[uigf]            |    sets the candidate models rate heterogeneity|
-|     |              | u                 |   uniform|                          
-|     |              | i                |    proportion of invariant sites (+I)|
-|     |              | g                |    discrite Gamma rate categories (+G)|
-|     |              | f                |    both +I and +G (+I+G)|            
-|  -m,| --models | _list)                 |    sets the candidate model matrices separated by commas|
+|     |              | u               |   uniform|                          
+|     |              | i               |    proportion of invariant sites (+I)|
+|     |              | g               |    discrite Gamma rate categories (+G)|
+|     |              | f               |    both +I and +G (+I+G)|            
+|  -m,| --models | _list_              |    sets the candidate model matrices separated by commas|
 |     |                  |             |    dna: JC HKY TrN TPM1 TPM2 TPM3|      
 |     |                  |             |         TIM1 TIM2 TIM3 TVM GTR|         
 |     |                  |             |    protein: DAYHOFF LG DCMUT JTT MTREV WAG RTREV CPREV|
 |     |                  |             |             VT BLOSUM62 MTMAM MTART MTZOA PMB HIBV HIVW|
 |     |                  |             |             JTTDCMUT FLU SMTREV|        
 |  -s,| --schemes |[3|5|7|11|203]      |    sets the number of predefined DNA substitution schemes evaluated|
-|     |            | 3                  |   JC/F81, K80/HKY, SYM/GTR|       
-|     |            | 5                  |   + TrNef/TrN, TPM1/TPM1uf|       
-|     |            | 7                  |   + TIM1ef/TIM1, TVMef/TVM|       
-|     |            | 11                 |   + TPM2/TPM2uf, TPM3/TPM3uf, TIM2ef/TIM2, TIM3ef/TIM3|
-|     |            | 203                |   all possible GTR submatrices|   
-|  -T,| --template | _tool_             |    sets candidate models according to a specified tool|
+|     |            | 3                 |   JC/F81, K80/HKY, SYM/GTR|       
+|     |            | 5                 |   + TrNef/TrN, TPM1/TPM1uf|       
+|     |            | 7                 |   + TIM1ef/TIM1, TVMef/TVM|       
+|     |            | 11                |   + TPM2/TPM2uf, TPM3/TPM3uf, TIM2ef/TIM2, TIM3ef/TIM3|
+|     |            | 203               |   all possible GTR submatrices|   
+|  -T,| --template | _tool_            |    sets candidate models according to a specified tool|
 |     |            |raxml              |    RAxML (DNA 3 schemes / AA full search)|
 |     |            |phyml              |    PhyML (DNA full search / 14 AA matrices)|
 |     |            |mrbayes            |    MrBayes (DNA 3 schemes / 8 AA matrices)|
