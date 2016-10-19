@@ -34,7 +34,7 @@ Welcome to the ModelTest wiki!
 |  -f,| --frequencies |[ef]            |    sets the candidate models frequencies|
 |     |               | e              |    estimated - maximum likelihood (DNA) / empirical (AA)|
 |     |               | f              |    fixed - equal (DNA) / model defined (AA)|
-|  -h,| --model-het |[uigf]            |    sets the candidate models rate heterogeneity|
+|  -h,| --model-het | _uigf_           |    sets the candidate models rate heterogeneity|
 |     |              | u               |   uniform|                          
 |     |              | i               |    proportion of invariant sites (+I)|
 |     |              | g               |    discrite Gamma rate categories (+G)|
@@ -45,7 +45,7 @@ Welcome to the ModelTest wiki!
 |     |                  |             |    protein: DAYHOFF LG DCMUT JTT MTREV WAG RTREV CPREV|
 |     |                  |             |             VT BLOSUM62 MTMAM MTART MTZOA PMB HIBV HIVW|
 |     |                  |             |             JTTDCMUT FLU SMTREV|        
-|  -s,| --schemes |[3|5|7|11|203]      |    sets the number of predefined DNA substitution schemes evaluated|
+|  -s,| --schemes | _3,5,7,11,203_     |    sets the number of predefined DNA substitution schemes evaluated|
 |     |            | 3                 |   JC/F81, K80/HKY, SYM/GTR|       
 |     |            | 5                 |   + TrNef/TrN, TPM1/TPM1uf|       
 |     |            | 7                 |   + TIM1ef/TIM1, TVMef/TVM|       
