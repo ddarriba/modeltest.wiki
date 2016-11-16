@@ -6,8 +6,7 @@
 * Felsenstein, J. (1988). Phylogenies from molecular sequences: inference and reliability. Annual Review of Genetics, 22, 521–565.
 * Goldman, N. (1993a). Simple diagnostic statistical test of models of dna substitution. Journal of Molecular Evolution, 37, 650–661.
 * Goldman, N. (1993b). Statistical tests of models of dna substitution. Journal of Molecular Evolution, 36, 182–198.
-* Goldman, N. and Whelan, S. (2000). Statistical tests of gamma-distributed rate heterogeneity in models of sequence evolution in phylogenetics. Molecular
-* Biology and Evolution, 17, 975–978.
+* Goldman, N. and Whelan, S. (2000). Statistical tests of gamma-distributed rate heterogeneity in models of sequence evolution in phylogenetics. Molecular Biology and Evolution, 17, 975–978.
 * Hasegawa, M., Kishino, K., and Yano, T. (1985). Dating the human-ape splitting by a molecular clock of mitochondrial dna. Journal of Molecular Evolution, 22, 160–174.
 * Hoeting, J., Madigan, D., and Raftery, A. (1999). Bayesian model averaging: A tutorial. Statistical Science, 14, 382–417.
 * Huelsenbeck, J., Larget, B., and Alfaro, M. (2004). Bayesian phylogenetic model selection using reversible jump markov chain monte carlo. Molecular Biology and Evolution, 21, 1123–1133.
