@@ -7,7 +7,7 @@ Welcome to the ModelTest wiki!
 |  -d,| --datatype   | _data_type_t_       |    sets the data type|
 |     |              | nt  |    nucleotide        |
 |     |              | aa  |    amino acid|                          
-|  -i,| --input      | _input_msa_        |    sets the input alignment file (FASTA format, required)|
+|  -i,| --input      | _input_msa_        |    sets the input alignment file (FASTA or PHYLIP format, required)|
 |  -o,| --output     | _output_file_      |    pipes the output into a file|        
 |  -p,| --processes  | _n_procs_          |    sets the number of processors to use (shared memory)|
 |  -q,| --partitions | _partitions_file_  |    sets a partitioning scheme|          
