@@ -2,10 +2,10 @@ Run modeltest-ng with --help argument for an on-line description of usage and ar
 
 ## Example run
 
-1. Execute the following command line for testing all 88 models (gamma models with 4 rate categories), and then perform the model selection using Akaike (AIC) and Bayesian (BIC) criteria.
+1. Execute the following command line for testing all 88 models (gamma models with 4 rate categories) finding the Maximum Likelihood (ml) tree for each model, and then perform the model selection using Akaike (AIC) and Bayesian (BIC) criteria.
 
 ```
-$./modeltest−ng −i example−data/dna/ tiny.fas
+$./modeltest−ng −i example−data/dna/tiny.fas -t ml
 ```
 
 2. This will generate the following output:
