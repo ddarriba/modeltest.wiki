@@ -1,4 +1,4 @@
-Welcome to the ModelTest wiki!
+Run modeltest-ng with --help argument for an on-line description of usage and arguments.
 
 ## Arguments
 
