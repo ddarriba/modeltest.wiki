@@ -1,4 +1,4 @@
-Welcome to the ModelTest wiki!
+Welcome to the ModelTest-NG wiki!
 
 ## Getting started
 
