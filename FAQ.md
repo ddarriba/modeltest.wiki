@@ -1,8 +1,20 @@
 # Frequently Asked Questions
 
-### ModelTest GUI correctly compiles but cannot execute
+## Linux
 
-> I compiled ModelTest GUI in my Linux system, but when I try to run it I get the following message:
+### ModelTest correctly compiles but cannot execute
+
+#### ModelTest shows the following error message
+
+`error while loading shared libraries: libpll_binary.so.0: cannot open shared object file: No such file or directory`
+
+ModelTest cannot resolve PLL modules library. First, locate where libpll was installed (e.g., search for the reported file: "libpll_binary.so.0"). If you ran the build script, the it should be in `build/lib` directory. Next, set `LD_LIBRARY_PATH` environment variable to the libpll location. For example:
+
+```
+$ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$PWD/build/lib
+```
+
+#### I compiled ModelTest GUI in my Linux system, but when I try to run it I get the following message:
 
 `bash: ./modeltest−gui: No such file or directory`
 
