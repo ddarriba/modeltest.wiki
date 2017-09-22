@@ -56,6 +56,8 @@ $ ./configure && make
 $ sudo make install
 ```
 
+At this point, ModelTest-NG binaries are system-wide installed, but you can also find them at `src/modeltest-ng` and `mpi/modeltest-mpi`.
+
 4- Perform a **test run**
 ```
 $ modeltest-ng -i example-data/dna/tiny.fas
@@ -64,3 +66,5 @@ $ modeltest-ng -i example-data/dna/tiny.fas
 ## Parallel execution
 
 ModelTest can be run in parallel in 2 coarse-grain flavors: (i) PTHREADS intra-node taking advantage of shared memory, and (ii) MPI inter-node for distributed memory architectures.
+
+MPI version is automatically compiled as long as there is an MPI compiler available.
