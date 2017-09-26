@@ -6,10 +6,10 @@
 | F81   | Felsenstein, 1981 | 3 | unequal | AC=AG=AT=CG=CT=GT | 000000 |
 | K80   | Kimura, 1980 | 1 | equal | AC=AT=CG=GT AG=GT | 010010 |
 | HKY   | Hasegawa et al., 1985 | 4 | unequal | AC=AT=CG=GT AG=GT | 010010 |
-| TrNef | Tamura and Nei, 1993 | 2 | equal | AC=AT=CG=GT AG GT | 010020 |
-| TrN   | Tamura and Nei, 1993 | 5 | unequal | AC=AT=CG=GT AG GT | 010020 |
+| TrNef (TN93ef) | Tamura and Nei, 1993 | 2 | equal | AC=AT=CG=GT AG GT | 010020 |
+| TrN (TN93) | Tamura and Nei, 1993 | 5 | unequal | AC=AT=CG=GT AG GT | 010020 |
 | TPM1 (K81) | Kimura, 1981 | 2 | equal | AC=GT AG=CT AT=CG | 012210 |
-| TPM1uf | Kimura, 1981 | 5 | unequal | AC=GT AG=CT AT=CG | 012210 |
+| TPM1uf (K81uf) | Kimura, 1981 | 5 | unequal | AC=GT AG=CT AT=CG | 012210 |
 | TPM2  |  | 2 | equal | AC=AT CG=GT AG=CT | 010212 |
 | TPM2uf |  | 5 | unequal | AC=AT CG=GT AG=CT | 010212 |
 | TPM3 |  | 2 | equal | AC=AT AG=GT AG=CT | 012012 |
