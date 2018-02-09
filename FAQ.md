@@ -27,6 +27,22 @@ show /lib/ld64.so. There are 2 solutions for this:
 
 ## OS X
 
+Note: Solutions here might require the use of HomeBrew. In that case, please visit [homebrew](https://brew.sh/) site and follow the installation instructions. Typically is just one line you should paste on a terminal.
+
 #### How can I get QT to work in OS X?:
 
-Perhaps the easiest way is to install it through HomeBrew. Visit [homebrew](https://brew.sh/) site and follow the installation instructions. Typically is just one line you should paste on a terminal.
+You need to install `qt5`:
+
+```
+$ brew install qt5
+```
+`qmake` binary would be located in `/usr/local/opt/qt/bin`, so either 
+
+1. add it to the path:
+```
+$ export PATH="/usr/local/opt/qt/bin:$PATH"
+```
+2. or use the absolute path in modeltest-ng `build.sh` script:
+```
+qmake_bin=/usr/local/opt/qt/bin/qmake   # qmake binary (for GUI)
+```
