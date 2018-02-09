@@ -23,3 +23,10 @@ show /lib/ld64.so. There are 2 solutions for this:
 
 1. Change build script such that pll is linked dynamically: remove "`build_static`" from `mt_qt_extra_conf`.
 1. Use the correct linker: Add `-Wl,–dynamic-linker=/lib64/ld-linux-x86-64.so.2` at `src/modeltest.pro` to the `LIBS` variable in the `pll_static` section at the end of the file.
+
+
+## OS X
+
+#### How can I get QT to work in OS X?:
+
+Perhaps the easiest way is to install it through HomeBrew. Visit [homebrew](https://brew.sh/) site and follow the installation instructions. Typically is just one line you should paste on a terminal.
