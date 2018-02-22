@@ -22,7 +22,7 @@ Most likely the compiler chose a wrong linker. Running ldd command on modeltest-
 show /lib/ld64.so. There are 2 solutions for this:
 
 1. Change build script such that pll is linked dynamically: remove "`build_static`" from `mt_qt_extra_conf`.
-1. Use the correct linker: Add `-Wl,–dynamic-linker=/lib64/ld-linux-x86-64.so.2` at `src/modeltest.pro` to the `LIBS` variable in the `pll_static` section at the end of the file.
+1. Use the correct linker: Add `-Wl,--dynamic-linker=/lib64/ld-linux-x86-64.so.2` at `src/modeltest.pro` to the `LIBS` variable in the `pll_static` section at the end of the file.
 
 
 ## OS X
