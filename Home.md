@@ -47,6 +47,12 @@ make
 
 ModelTest-NG binaries will be placed in `modeltest-ng/bin` directory.
 
+**Important:** If `cmake` fails because of missing files, please try cloning the repository recursively:
+
+```
+git clone --recursive https://github.com/ddarriba/modeltest
+```
+
 #### b) Build ModelTest-NG using autotools
 
 If you have downloaded a complete distribution, check the following files exist:
