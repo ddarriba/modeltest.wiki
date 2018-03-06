@@ -1,4 +1,4 @@
-The easy way is to download the ModelTest-NG binary from the [releases page](https://github.com/ddarriba/modeltest/releases). 
+The easy way is to download the ModelTest-NG **binary** from the [releases page](https://github.com/ddarriba/modeltest/releases). 
 For each release you will find the source package and **static compiled binaries** for different operating systems.
 
 Alternatively, if there are no binaries for your system or you prefer compiling your own binaries, I suggest you download the sources tarball. That distribution comes with a _configure_ script. Note that before compiling ModelTest-NG you need to install the phylogenetic likelihood library modules, that are also included.
