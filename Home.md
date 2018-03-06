@@ -4,6 +4,7 @@ Welcome to the ModelTest-NG wiki!
 
 * [[Requirements|Requirements]]
 * [[Download and Install|Download-And-Install]]
+* [[Test Run|Test-Run]]
 * [[Input Data|Input-Data]]
 * [[Command Line|Command-line]]
 
@@ -12,6 +13,6 @@ Welcome to the ModelTest-NG wiki!
 * [[Models of Evolution|Models-of-evolution]]
 * [[References|References]]
 
-# Some help
+# Help!
 
 * [[Frequently Asked Questions (FAQ)|FAQ]]
