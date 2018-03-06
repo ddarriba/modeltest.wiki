@@ -1,5 +1,8 @@
 # Frequently Asked Questions
 
+* [Linux](#linux)
+* [OS X](#os-x)
+
 ## Linux
 
 ### ModelTest correctly compiles but cannot execute
