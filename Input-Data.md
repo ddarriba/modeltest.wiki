@@ -1,3 +1,9 @@
+# ModelTest-NG Input Data
+
+[Multiple Sequence Alignment](#multiple-sequence-alignment)
+[Topology type](#topology-type)
+[Partition files](#partition-files)
+
 # Multiple Sequence Alignment
 
 The main and only required argument is the multiple sequence alignment file (−i argument). ModelTest-NG
