@@ -1,5 +1,5 @@
 * [Nucleotide Substition Models](#nucleotide-substitution-models)
-* [Amino acid replacement models](#Amino-acid-replacement-models)
+* [Amino acid replacement models](#amino-acid-replacement-models)
 
 ## Nucleotide substitution models
 
