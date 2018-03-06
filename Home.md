@@ -1,9 +1,17 @@
 Welcome to the ModelTest-NG wiki!
 
+# Getting started
+
+* [[Requirements|Requirements]]
 * [[Download and Install|Download-And-Install]]
+* [[Input Data|Input-Data]]
+* [[Command Line|Command-line]]
 
-## Parallel execution
+# Background
 
-ModelTest can be run in parallel in 2 coarse-grain flavors: (i) PTHREADS intra-node taking advantage of shared memory, and (ii) MPI inter-node for distributed memory architectures.
+* [[Models of Evolution|Models-of-evolution]]
+* [[References|References]]
 
-MPI version is automatically compiled as long as there is an MPI compiler available.
+# Some help
+
+* [[Frequently Asked Questions (FAQ)|FAQ]]
