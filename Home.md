@@ -4,9 +4,9 @@ Welcome to the ModelTest-NG wiki!
 
 * [[Requirements|Requirements]]
 * [[Download and Install|Download-And-Install]]
-* [[Test Run|Test-Run]]
 * [[Input Data|Input-Data]]
 * [[Command Line|Command-line]]
+* [[Graphical User Interface (GUI)|Graphical-Interface]]
 
 # Background
 
