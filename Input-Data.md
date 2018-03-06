@@ -1,5 +1,3 @@
-# ModelTest-NG Input Data
-
 * [Multiple Sequence Alignment](#multiple-sequence-alignment)
 * [Topology type](#topology-type)
 * [Partition files](#partition-files)
