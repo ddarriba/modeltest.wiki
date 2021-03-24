@@ -37,9 +37,27 @@ MPI version:
 ```
 cd modeltest-ng
 mkdir build && cd build
-cmake -DUSE_MPI=ON ..
+cmake -DENABLE_MPI=ON ..
 make
 ```
+
+GUI version:
+
+Try running `qmake`, and if you observe and error,
+install `qt5-default` from apt repositories:
+
+```bash
+$ sudo apt-get install qt5-default
+```
+Then run:
+
+```
+cd modeltest-ng
+mkdir build && cd build
+cmake -DENABLE_GUI=ON ..
+make
+```
+Run 'modeltest-gui' without arguments for loading the GUI
 
 ModelTest-NG binaries will be placed in `modeltest-ng/bin` directory.
 
@@ -49,85 +67,7 @@ ModelTest-NG binaries will be placed in `modeltest-ng/bin` directory.
 git clone --recursive https://github.com/ddarriba/modeltest
 ```
 
-#### b) Build ModelTest-NG using autotools
-
-If you have downloaded a complete distribution, check the following files exist:
-* pll-modules-x.y.z.tar.gz (or libs/pll-modules)
-* libpll-x.y.z.tar.gz (or libs/pll-modules/libs/libpll)
-* build.sh
-
-Run the installer script:
-
-```bash
-$ build.sh
-```
-
-This should extract and compile the required libraries and link them statically
-in the ModelTest-NG binaries for console (modeltest-ng, modeltest-mpi) and GUI (modeltest-gui) if
-a valid `qmake` is available.
-
-Note that, qmake might be available in some linux distributions,
-but NOT a functional QT framework.
-Try running `qmake`, and if you observe and error,
-install `qt5-default` from apt repositories:
-
-```bash
-$ sudo apt-get install qt5-default
-```
-
-The resulting binaries and libraries will be placed in `build/bin` and `build/lib` directories
-
-### Compiling manually (**Linux** and **OS X**)
-
-Open a command console, and type the following commands. 
-In case the configure script does not exist, it must be generated using autotools:
-
-```
-$ autoreconf -i
-```
-
-1- Compile and install **libpll** (located at libs/pll-modules/libs/libpll):
-```
-$ cd libs/pll-modules/libs/libpll
-$ ./configure && make
-$ sudo make install
-$ cd -
-```
-
-2- Compile and install **pll modules** (located at libs/pll-modules):
-```
-$ cd libs/pll-modules
-$ ./configure && make
-$ sudo make install
-$ cd -
-```
-
-3- Compile and install **ModelTest-NG**:
-```
-$ ./configure && make
-$ sudo make install
-```
-
-At this point, ModelTest-NG binaries are system-wide installed, but you can also find them at `src/modeltest-ng` and `mpi/modeltest-mpi`.
-
-4- Perform a **test run**
-```
-$ modeltest-ng -i example-data/dna/tiny.fas
-```
-
 To compile a Windows executable, install MinGW and run:
 
 $ ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes mingw64-configure
 $ make
-
-#### Graphical User Interface
-
-To install ModelTest-NG GUI type the following commands:
-
-```bash
-$ ./build_qmake-sh
-$ make -f Makefile.qmake
-$ make install -f Makefile.qmake
-```
-
-Run 'modeltest-gui' without arguments for loading the GUI
