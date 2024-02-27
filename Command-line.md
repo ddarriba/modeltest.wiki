@@ -148,7 +148,6 @@ Frequencies:        0.4199 0.1549 0.2022 0.2229
 Commands:
   > phyml  -i example-data/dna/tiny.fas -m 000000 -f m -v e -a 0 -c 1 -o tlr
   > raxmlHPC-SSE3 -s example-data/dna/tiny.fas -c 1 -m GTRCATIX --JC69 -n EXEC_NAME -p PARSIMONY_SEED
-  > paup -s example-data/dna/tiny.fas
   > iqtree -s example-data/dna/tiny.fas -m F81+I
 ```
 
@@ -219,4 +218,3 @@ strict consensus: ((P6,P1)[1.00000],P4,P5,(P2,P3)[1.00000]);
 |     |            |raxml              |    RAxML (DNA 3 schemes / AA full search)|
 |     |            |phyml              |    PhyML (DNA full search / 14 AA matrices)|
 |     |            |mrbayes            |    MrBayes (DNA 3 schemes / 8 AA matrices)|
-|     |            |paup               |    PAUP* (DNA full search / AA full search)|
